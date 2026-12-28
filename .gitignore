@@ -1,0 +1,14 @@
+# only the app itself is published
+/*
+!/.gitignore
+!/.gitattributes
+!/app.pyw
+!/engine.py
+!/fixes.txt
+!/install.bat
+!/start.bat
+!/requirements.txt
+!/requirements-nvidia.txt
+!/README.md
+!/LICENSE
+!/history.png

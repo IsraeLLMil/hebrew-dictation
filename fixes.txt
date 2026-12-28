@@ -1,0 +1,8 @@
+# מה המודל כותב = מה צריך להיות. שורה לכל תיקון.
+Cloud Code = Claude Code
+קלוד קוד = Claude Code
+קודקס = Codex
+אנטי גרביטי = Antigravity
+CloudflareDrop = Cloudflare Drop
+ישראל עלם = IsraeLLM
+צ'ט = צ'אט
